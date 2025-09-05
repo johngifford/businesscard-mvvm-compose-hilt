@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.kotlin/
+
+# Build outputs
+.gradle/
+**/build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local config & secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Logs & cruft
+*.log
+.DS_Store
+Thumbs.db
